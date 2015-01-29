@@ -1,1 +1,1 @@
-Welcome to the ar wiki!
+Welcome to the AR@Zühlke wiki!
