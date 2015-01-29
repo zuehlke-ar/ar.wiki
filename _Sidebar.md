@@ -1,4 +1,4 @@
-- Home
-- Agenda
-- AR
-- VR
+- [Home](https://github.com/zuehlke-ar/ar/wiki)
+- [Agenda](https://github.com/zuehlke-ar/ar/wiki/Agenda)
+- [Augmented reality](https://github.com/zuehlke-ar/ar/wiki/Augmented-reality-%28AR%29)
+- [Virtual reality](https://github.com/zuehlke-ar/ar/wiki/Virtual-reality-%28VR%29)
